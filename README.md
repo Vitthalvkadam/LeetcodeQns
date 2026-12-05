@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0228-summary-ranges](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0228-summary-ranges) |
 | [0289-game-of-life](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0289-game-of-life) |
 | [0322-coin-change](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0322-coin-change) |
+| [0349-intersection-of-two-arrays](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0410-split-array-largest-sum) |
 | [0456-132-pattern](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0496-next-greater-element-i) |
@@ -44,11 +45,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0202-happy-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0349-intersection-of-two-arrays) |
 ## Quicksort
 |  |
 | ------- |
@@ -87,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0202-happy-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0496-next-greater-element-i) |
 ## Divide and Conquer
 |  |
@@ -133,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0162-find-peak-element](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0456-132-pattern) |
