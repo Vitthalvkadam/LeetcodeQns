@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0168-excel-sheet-column-title) |
+| [0202-happy-number](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0263-ugly-number) |
 | [0441-arranging-coins](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0441-arranging-coins) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0202-happy-number) |
 ## Sorting
 |  |
 | ------- |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0202-happy-number) |
 | [0496-next-greater-element-i](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0496-next-greater-element-i) |
 ## Divide and Conquer
 |  |
@@ -224,4 +227,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Vitthalvkadam/LeetcodeQns/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
